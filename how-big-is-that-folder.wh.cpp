@@ -3,6 +3,9 @@
 // @name            How Big Is That Folder
 // @description     Shows folder sizes in File Explorer and sorts folders by size together with files
 // @version         2.2
+// @author          ize69
+// @github          https://github.com/ize69
+// @license         GPL-3.0
 // @include         *
 // @exclude         conhost.exe
 // @exclude         Everything.exe
@@ -22,6 +25,7 @@
 // ==/WindhawkMod==
 
 // License: GNU General Public License v3.0
+// Modified from "Better file sizes in Explorer details" by m417z, December 2026.
 
 // ==WindhawkModReadme==
 /*
@@ -76,6 +80,11 @@ bar**.
 * 64-bit Windows and Windhawk 1.6 or newer.
 * 32-bit programs and Everything's own windows don't show folder sizes.
 * Manual mode doesn't follow links or junctions inside a folder.
+
+## Credits
+
+Based on "Better file sizes in Explorer details" by
+[m417z](https://github.com/m417z). This is a modified version.
 */
 // ==/WindhawkModReadme==
 
